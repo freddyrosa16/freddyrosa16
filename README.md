@@ -4,13 +4,7 @@
 
 Transitioning into backend software engineering. Building multiplayer AI agent tooling and learning systems by shipping real code.
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-![CLI](https://img.shields.io/badge/-CLI-000000?style=flat-square&logo=gnu-bash&logoColor=white)
-![Codex](https://img.shields.io/badge/-Codex-121212?style=flat-square&logo=openai&logoColor=white)
-![macOS](https://img.shields.io/badge/-macOS-000000?style=flat-square&logo=apple&logoColor=white)
+Python · FastAPI · PostgreSQL · Git · CLI · Codex · macOS
 
 ## Start Here
 
@@ -25,8 +19,7 @@ Transitioning into backend software engineering. Building multiplayer AI agent t
 
 ## Connect
 
-[![freddyrosa16](https://img.shields.io/badge/-@freddyrosa16-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/freddyrosa16)
-[![GitHub](https://img.shields.io/badge/-Follow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/freddyrosa16)
+[@freddyrosa16 on X](https://x.com/freddyrosa16) · [GitHub](https://github.com/freddyrosa16)
 
 ---
 
