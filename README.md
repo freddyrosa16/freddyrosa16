@@ -4,13 +4,13 @@
 
 Transitioning into backend software engineering. Building multiplayer AI agent tooling and learning systems by shipping real code.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![CLI](https://img.shields.io/badge/CLI-000000?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![Codex](https://img.shields.io/badge/Codex-121212?style=for-the-badge&logo=openai&logoColor=white)
-![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)
+![Python](https://img.shields.io/badge/Python-111111?style=flat&logo=python&logoColor=3776AB)
+![FastAPI](https://img.shields.io/badge/FastAPI-111111?style=flat&logo=fastapi&logoColor=009688)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111111?style=flat&logo=postgresql&logoColor=4169E1)
+![Git](https://img.shields.io/badge/Git-111111?style=flat&logo=git&logoColor=F05032)
+![CLI](https://img.shields.io/badge/CLI-111111?style=flat&logo=gnu-bash&logoColor=4EAA25)
+![Codex](https://img.shields.io/badge/Codex-111111?style=flat&logo=openai&logoColor=white)
+![macOS](https://img.shields.io/badge/macOS-111111?style=flat&logo=apple&logoColor=white)
 
 ## Start Here
 
@@ -25,8 +25,8 @@ Transitioning into backend software engineering. Building multiplayer AI agent t
 
 ## Connect
 
-[![@freddyrosa16](https://img.shields.io/badge/%40freddyrosa16-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/freddyrosa16)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/freddyrosa16)
+[![@freddyrosa16](https://img.shields.io/badge/%40freddyrosa16-111111?style=flat&logo=x&logoColor=white)](https://x.com/freddyrosa16)
+[![GitHub](https://img.shields.io/badge/GitHub-111111?style=flat&logo=github&logoColor=white)](https://github.com/freddyrosa16)
 
 ---
 
