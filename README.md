@@ -1,14 +1,35 @@
-# Hey, I'm Freddy 👋
+# Hi, I'm Freddy 👋
 
-I'm learning backend development with [Boot.dev](https://www.boot.dev/) and building projects as I go. Right now, I'm working with Python, Git, and the command line.
+📍 **San Juan, Puerto Rico** | 🛠️ **Backend & AI Agents Builder** | 📈 **Building in public**
 
-## What I'm working on
+Transitioning into backend software engineering. Building multiplayer AI agent tooling and learning systems by shipping real code.
 
-- **[Rozu](https://github.com/freddyrosa16/rozu)** — an open-source AI agent project I'm building step by step. It's still a work in progress.
-- **[Bookbot](https://github.com/freddyrosa16/Bookbot)** — a Python project that analyzes books and counts words and characters.
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
+![CLI](https://img.shields.io/badge/-CLI-000000?style=flat-square&logo=gnu-bash&logoColor=white)
+![Codex](https://img.shields.io/badge/-Codex-121212?style=flat-square&logo=openai&logoColor=white)
+![macOS](https://img.shields.io/badge/-macOS-000000?style=flat-square&logo=apple&logoColor=white)
 
-## What I'm learning
+## Start Here
 
-I'm practicing how to break problems into smaller pieces, write clearer code, and use Git to keep track of my work. I share my projects here as I learn and improve them.
+- 🧱 **[Concretude](https://concretude.com)** - multiplayer workspace and permission proxy for humans and AI coding agents *(in progress)*
+- ✅ **[task_tracker_cli](https://github.com/freddyrosa16/task_tracker_cli)** - command-line task tracker built in Python
 
-[Check out the Rozu landing page](https://freddyrosa16.github.io/rozu/)
+## Current Focus
+
+- **Concretude** - building the backend core from scratch (HTTP API, Postgres, WebSockets, and permission-gated agent tool calls)
+- **Backend fundamentals** - working through projects and drills on [Boot.dev](https://www.boot.dev/)
+- **Agentic workflows** - exploring how humans and coding agents collaborate safely on real repos
+
+## Connect
+
+[![freddyrosa16](https://img.shields.io/badge/-@freddyrosa16-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/freddyrosa16)
+[![GitHub](https://img.shields.io/badge/-Follow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/freddyrosa16)
+
+---
+
+### Philosophy
+
+> Build small, run the code, read the errors, ship every week. I'd rather understand every line of one real backend than collect unfinished demos.
