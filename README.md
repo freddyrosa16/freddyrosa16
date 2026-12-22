@@ -4,13 +4,8 @@
 
 Transitioning into backend software engineering. Building multiplayer AI agent tooling and learning systems by shipping real code.
 
-![Python](https://img.shields.io/badge/-%20-eaecef?style=flat-square&logo=python&logoColor=3776AB)
-![FastAPI](https://img.shields.io/badge/-%20-eaecef?style=flat-square&logo=fastapi&logoColor=009688)
-![PostgreSQL](https://img.shields.io/badge/-%20-eaecef?style=flat-square&logo=postgresql&logoColor=4169E1)
-![Git](https://img.shields.io/badge/-%20-eaecef?style=flat-square&logo=git&logoColor=F03C2E)
-![CLI](https://img.shields.io/badge/-%20-eaecef?style=flat-square&logo=gnubash&logoColor=4EAA25)
-<img src="icons/codex.png" alt="Codex" width="25" height="20" />
-![macOS](https://img.shields.io/badge/-%20-eaecef?style=flat-square&logo=apple&logoColor=000000)
+![Python, FastAPI, PostgreSQL, Git, Bash, macOS](https://skillicons.dev/icons?i=py,fastapi,postgres,git,bash,apple)
+<img src="icons/codex.png" alt="Codex" width="48" height="48" />
 
 ## Start Here
 
