@@ -6,6 +6,10 @@ Transitioning into backend software engineering. Building multiplayer AI agent t
 
 ![Python, FastAPI, PostgreSQL, Git, Bash, macOS](https://skillicons.dev/icons?i=py,fastapi,postgres,git,bash,apple)
 <img src="icons/codex.png" alt="Codex" width="48" height="48" />
+<img src="icons/claude.png" alt="Claude" width="48" height="48" />
+<img src="icons/grok.png" alt="Grok Build" width="48" height="48" />
+<img src="icons/cursor.png" alt="Cursor" width="48" height="48" />
+<img src="icons/hermes.png" alt="Hermes" width="48" height="48" />
 
 ## Start Here
 
@@ -20,8 +24,8 @@ Transitioning into backend software engineering. Building multiplayer AI agent t
 
 ## Connect
 
-[![X](https://img.shields.io/badge/-%20-eaecef?style=flat-square&logo=x&logoColor=000000)](https://x.com/freddyrosa16)
-[![GitHub](https://img.shields.io/badge/-%20-eaecef?style=flat-square&logo=github&logoColor=181717)](https://github.com/freddyrosa16)
+<a href="https://x.com/freddyrosa16"><img src="icons/x.png" alt="X" width="48" height="48" /></a>
+<a href="https://github.com/freddyrosa16"><img src="https://skillicons.dev/icons?i=github" alt="GitHub" /></a>
 
 ---
 
