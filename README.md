@@ -9,7 +9,7 @@ Transitioning into backend software engineering. Building multiplayer AI agent t
 ![PostgreSQL](https://img.shields.io/badge/-%20-eaecef?style=flat-square&logo=postgresql&logoColor=4169E1)
 ![Git](https://img.shields.io/badge/-%20-eaecef?style=flat-square&logo=git&logoColor=F03C2E)
 ![CLI](https://img.shields.io/badge/-%20-eaecef?style=flat-square&logo=gnubash&logoColor=4EAA25)
-![Codex](https://cdn.jsdelivr.net/npm/simple-icons@11.14.0/icons/openai.svg)
+<img src="icons/codex.png" alt="Codex" width="25" height="20" />
 ![macOS](https://img.shields.io/badge/-%20-eaecef?style=flat-square&logo=apple&logoColor=000000)
 
 ## Start Here
