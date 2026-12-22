@@ -10,9 +10,9 @@ Transitioning into backend software engineering. Building multiplayer AI agent t
 <img src="icons/grok.png" alt="Grok Build" width="48" height="48" />
 <img src="icons/cursor.png" alt="Cursor" width="48" height="48" />
 <img src="icons/hermes.png" alt="Hermes" width="48" height="48" />
-![Qwen](https://img.shields.io/badge/-Qwen-082DFF?style=flat-square&logo=qwen&logoColor=white)
-![DeepSeek](https://img.shields.io/badge/-DeepSeek-5786FE?style=flat-square&logo=deepseek&logoColor=white)
-![Ollama](https://img.shields.io/badge/-Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+<img src="icons/qwen.png" alt="Qwen" width="48" height="48" />
+<img src="icons/deepseek.png" alt="DeepSeek" width="48" height="48" />
+<img src="icons/ollama.png" alt="Ollama" width="48" height="48" />
 
 ## Start Here
 
