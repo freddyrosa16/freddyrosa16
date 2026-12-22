@@ -4,12 +4,15 @@
 
 Transitioning into backend software engineering. Building multiplayer AI agent tooling and learning systems by shipping real code.
 
-![Python, FastAPI, PostgreSQL, Git, Bash, macOS](https://skillicons.dev/icons?i=py,fastapi,postgres,git,bash,apple)
+![Python, Git, Bash, macOS](https://skillicons.dev/icons?i=py,git,bash,apple)
 <img src="icons/codex.png" alt="Codex" width="48" height="48" />
 <img src="icons/claude.png" alt="Claude" width="48" height="48" />
 <img src="icons/grok.png" alt="Grok Build" width="48" height="48" />
 <img src="icons/cursor.png" alt="Cursor" width="48" height="48" />
 <img src="icons/hermes.png" alt="Hermes" width="48" height="48" />
+![Qwen](https://img.shields.io/badge/-Qwen-082DFF?style=flat-square&logo=qwen&logoColor=white)
+![DeepSeek](https://img.shields.io/badge/-DeepSeek-5786FE?style=flat-square&logo=deepseek&logoColor=white)
+![Ollama](https://img.shields.io/badge/-Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
 
 ## Start Here
 
