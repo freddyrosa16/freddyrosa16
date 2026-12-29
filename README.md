@@ -1,37 +1,17 @@
-# Hi, I'm Freddy 👋
+# Hi, I'm Freddy
 
-📍 **San Juan, Puerto Rico** | 🛠️ **Backend & AI Agents Builder** | 📈 **Building in public**
+I'm learning backend engineering in San Juan, Puerto Rico. I build small tools in Python and use them to practice working with data, testing edge cases, and explaining how a program behaves.
 
-Transitioning into backend software engineering. Building multiplayer AI agent tooling and learning systems by shipping real code.
+## A project you can run
 
-![Python, Git, Bash, macOS](https://skillicons.dev/icons?i=py,git,bash,apple)
-<img src="icons/codex.png" alt="Codex" width="48" height="48" />
-<img src="icons/claude.png" alt="Claude" width="48" height="48" />
-<img src="icons/grok.png" alt="Grok Build" width="48" height="48" />
-<img src="icons/cursor.png" alt="Cursor" width="48" height="48" />
-<img src="icons/hermes.png" alt="Hermes" width="48" height="48" />
-<img src="icons/qwen.png" alt="Qwen" width="48" height="48" />
-<img src="icons/deepseek.png" alt="DeepSeek" width="48" height="48" />
-<img src="icons/ollama.png" alt="Ollama" width="48" height="48" />
+[**Task Tracker CLI**](https://github.com/freddyrosa16/task_tracker_cli) stores tasks in a local JSON file. You can add a task, change its status, and filter the list from your terminal. It uses only the Python standard library.
 
-## Start Here
+[Try the walkthrough](https://github.com/freddyrosa16/task_tracker_cli#quick-start) · [Follow a command through the code](https://github.com/freddyrosa16/task_tracker_cli/blob/main/main.py) · [See the current limitations](https://github.com/freddyrosa16/task_tracker_cli#current-limitations)
 
-- 🧱 **[Concretude](https://concretude.com)** - multiplayer workspace and permission proxy for humans and AI coding agents *(in progress)*
-- ✅ **[task_tracker_cli](https://github.com/freddyrosa16/task_tracker_cli)** - command-line task tracker built in Python
+## What I'm exploring next
 
-## Current Focus
+- **Python and SQL** · How do I keep a report accurate when a file contains duplicate records?
+- **Backend APIs** · What should happen when a client sends the same request twice?
+- **Applied machine learning** · When does a classifier route support requests better than a simple rule?
 
-- **Concretude** - building the backend core from scratch (HTTP API, Postgres, WebSockets, and permission-gated agent tool calls)
-- **Backend fundamentals** - working through projects and drills on [Boot.dev](https://www.boot.dev/)
-- **Agentic workflows** - exploring how humans and coding agents collaborate safely on real repos
-
-## Connect
-
-<a href="https://x.com/freddyrosa16"><img src="icons/x.png" alt="X" width="48" height="48" /></a>
-<a href="https://github.com/freddyrosa16"><img src="https://skillicons.dev/icons?i=github" alt="GitHub" /></a>
-
----
-
-### Philosophy
-
-> Build small, run the code, read the errors, ship every week. I'd rather understand every line of one real backend than collect unfinished demos.
+[Find me on X](https://x.com/freddyrosa16)
